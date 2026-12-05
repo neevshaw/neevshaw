@@ -23,6 +23,7 @@ I'm a student who likes building things that solve real problems, from assistive
 
 ##### 2023 - 2024
 - **[You Discover Math Games](https://github.com/You-Discover-Math-Games/You-Discover-Math-Games.github.io)**: browser math games: Euclid Says and Race to Hilbert's Hotel | [website](https://www.youdiscovermath.org/math-games/)
+- **[AP CSA Final Project](https://github.com/neevshaw/AP-CSA-Final-Project)**: two-player chess game in Java with castling, en passant, promotion, and checkmate detection
 
 ##### 2022 - 2023
 - **[Health@Home](https://github.com/neevshaw/OHS-Hackathon-Projects/tree/main/Health-at-Home%20(2022))**: suggests over-the-counter medication for common symptoms
