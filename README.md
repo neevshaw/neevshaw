@@ -10,6 +10,7 @@ I'm a student who likes building things that solve real problems, from assistive
 ##### 2026 - 2027
 - **[BETTER AutoLaTeX](https://github.com/better-autolatex/better-autolatex.github.io)**: Chrome extension that renders Google Docs as LaTeX PDFs, with a split-screen preview | [website](https://better-autolatex.github.io)
 - **[Mars Orbiter](https://github.com/neevshaw/Mars-Orbiter)**: gravity game where you steer a satellite into orbit around Mars, with an AI mode powered by a reinforcement learning agent
+- **[IEEE BIBM 2026](https://github.com/neevshaw/IEEE-BIBM-2026)**: cross-cohort metagenomic analysis of how gut bacteria's potential to make butyrate changes across hypertension stages, presented as a paper and poster at IEEE BIBM 2026 | [paper](https://github.com/neevshaw/IEEE-BIBM-2026/blob/main/paper/Shaw-IEEE-BIBM-2026-UGHS.pdf) | [poster](https://github.com/neevshaw/IEEE-BIBM-2026/blob/main/paper/S59220_poster.pdf)
 
 ##### 2025 - 2026
 - **[Synapse](https://github.com/neevshaw/Synapse)**: connects students learning tech skills with local businesses that post real projects | [website](https://synapse2025.pythonanywhere.com/) | [demo](https://youtu.be/3xPCN-udqB8)
