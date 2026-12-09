@@ -16,6 +16,7 @@ I'm a student who likes building things that solve real problems, from assistive
 - **[OtherSide](https://github.com/neevshaw/OHS-Hackathon-Projects/tree/main/Other-Side%20(2025))**: balances a politically one-sided Instagram feed by temporarily following accounts from the other side
 - **[Canvas Planner](https://github.com/neevshaw/Canvas-Planner)**: one-tap app that turns the week's Canvas assignments into a to-do list | [website](https://canvasplanner.pythonanywhere.com/)
 - **[PReMa Research Project](https://github.com/neevshaw/PReMa-Research-Project)**: numerical study of eigenfunction correlators in the 1D Anderson model, published in *Advances in Nonlinear Analysis* | [paper](https://doi.org/10.1515/anona-2025-0198)
+- **[Data Science Final Project](https://github.com/neevshaw/Data-Science-Projects)**: logistic regression and hierarchical Bayesian models of how college acceptance rates differ by race, SES, and field of study, using national HSLS:09 data
 
 ##### 2024 - 2025
 - **[UpLevel Ops Projects](https://github.com/neevshaw/UpLevel-Ops-Projects)**: AI contract redlining and a legal-ops maturity assessment, built for a legal-operations consulting firm
