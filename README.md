@@ -40,4 +40,4 @@ research. Here is a timeline of some of my projects:
 - **<a href="https://github.com/neevshaw/Science-and-Engineering-Fair" target="_blank">Science and Engineering Fair</a>**: Arduino communication device designed to help people with ALS, built for the Science and Engineering Fair
 
 
-\* While a majority of these projects (especially the ones developed before 2025) were coded entirely by me, I did use an LLM to go back and organize some of the messier projects so that the code was easier-to-read and in structured folders. Ones that were developed primarily with AI are noted in the repository.
+\* While a majority of these projects (especially the ones developed before 2025) were coded entirely by me, I did use an LLM to go back and organize these repositories so that the code was easier-to-read and in structured folders. Ones that were developed primarily with AI are noted in the repository.
