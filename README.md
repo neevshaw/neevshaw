@@ -15,7 +15,7 @@ research. Here is a timeline of some of my projects:
 
 ##### 2026 - 2027
 - **<a href="https://github.com/neevshaw/IEEE-BIBM-2026" target="_blank">IEEE BIBM 2026</a>**: cross-cohort metagenomic analysis of how butyrogenic potential changes across hypertension stages, presented as a paper and poster at IEEE BIBM 2026 | <a href="https://github.com/neevshaw/IEEE-BIBM-2026/blob/main/paper/Shaw-IEEE-BIBM-2026-UGHS.pdf" target="_blank">paper</a> | <a href="https://github.com/neevshaw/IEEE-BIBM-2026/blob/main/paper/S59220_poster.pdf" target="_blank">poster</a>
-- **<a href="https://github.com/better-autolatex/better-autolatex.github.io" target="_blank">BETTER AutoLaTeX</a>**: Chrome extension that renders Google Docs as LaTeX PDFs| <a href="https://better-autolatex.github.io" target="_blank">website</a>
+- **<a href="https://github.com/better-autolatex/better-autolatex.github.io" target="_blank">BETTER AutoLaTeX</a>**: Chrome extension that renders Google Docs as LaTeX PDFs | <a href="https://better-autolatex.github.io" target="_blank">website</a>
 - **<a href="https://github.com/neevshaw/Mars-Orbiter" target="_blank">Mars Orbiter</a>**: physics simulator game where you steer a satellite into orbit around Mars, with the option to let a reinforcement learning model play
 
 ##### 2025 - 2026
